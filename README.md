@@ -137,7 +137,7 @@ an hour and 5.5 GB of disk.
 
 ## Tests
 
-12 tests, run on Python 3.9 through 3.13 in CI. They check the things that quietly
+12 tests, run on Python 3.10 through 3.13 in CI. They check the things that quietly
 produce a wrong benchmark rather than an error message:
 
 - the truth VCF really is chr20 only, so the denominator is not inflated
