@@ -1,0 +1,11 @@
+ref/
+data/*.fastq.gz
+data/*.bam
+data/*.bai
+data/*.vcf.gz
+data/*.tbi
+data/*.bed
+out/
+*.sdf/
+__pycache__/
+.pytest_cache/

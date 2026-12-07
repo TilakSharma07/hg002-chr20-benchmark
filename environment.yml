@@ -1,0 +1,11 @@
+name: varcall
+channels: [conda-forge, bioconda]
+dependencies:
+  - python=3.10
+  - bwa=0.7.19
+  - samtools=1.25
+  - bcftools
+  - gatk4
+  - rtg-tools=3.13
+  - tabix
+  - pytest
